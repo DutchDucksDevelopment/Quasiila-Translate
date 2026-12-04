@@ -1,12 +1,12 @@
-<!doctype html>
-<html>
-  <head>
+<!DOCTYPE html>
+<!-- saved from url=(0032)https://local-llms-ai.pages.dev/ -->
+<html><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
 	<title>Local-LLMs</title>
-    <script type="module" crossorigin src="/assets/index-BdvLNde9.js"></script>
-    <link rel="stylesheet" crossorigin href="/assets/index-ycNixHBL.css">
+    <script type="module" crossorigin="" src="./index_files/index-BdvLNde9.js.downloaden"></script>
+    <link rel="stylesheet" crossorigin="" href="./index_files/index-ycNixHBL.css">
   </head>
   <body>
-	<div id="modelselector">
+	<div id="modelselector" style="display: none;">
 		<select id="modeldropdown">
 			<option value="Qwen3.5-0.8B-q4f16_1-MLC">Qwen3.5 0.8B (small but new)</option>
 			<option value="Llama-3.2-1B-Instruct-q4f32_1-MLC">Llama-3.2 1B (outdated but bigger)</option>
@@ -14,15 +14,23 @@
 		</select>
 		<button id="load">Load ai model</button><br>
 	</div>
-	<div id="sendbar" style="display: none;">
-	    <textarea id="prompt" placeholder="Ask anything to local ai"></textarea>
+	<div id="sendbar" style="display: flex;">
+	    <textarea id="prompt" placeholder="Ask anything to local ai" style="width: 326px; height: 116px;"></textarea>
 		<button id="send">
-			<svg id="sendicon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send preview-icon"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"/><path d="m21.854 2.147-10.94 10.939"/></svg>
+			<svg id="sendicon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-send preview-icon"><path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path><path d="m21.854 2.147-10.94 10.939"></path></svg>
 		</button>
 	</div>
     <div id="output">
-		<pre id="outputtext" style="color: white;"></pre>
-		<progress id="model-progress" style="display: none;" value="0" max="100"></progress>
-	</div>
-  </body>
-</html>
+		<pre id="outputtext" style="color: white; display: none;">Generating…</pre>
+		
+	
+The user just wants a greeting, it's a casual hello. They haven't specified what I should do next, just said "hii". The key here is the user is greeting me warmly. It's kind of a casual, friendly interaction. I should respond warmly and appropriately for chat. I should be concise and friendly.
+<p>Hello there! 👋</p>
+<p>How can I help you? Is there something specific you'd like to talk about? 😊
+</p>
+<p>Hello there! 👋<br>How can I help you? Is there something specific you'd like to talk about?  </p>
+<p>Hope to hear hello again! 😊</p>
+</div>
+  
+
+</body></html>
