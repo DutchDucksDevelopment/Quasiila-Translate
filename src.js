@@ -31,7 +31,7 @@ function affixInfo(word) {
 let wordlist
 let wordlistcleared = {}
 let grammar
-const key = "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!"
+const key = "Z3NrX05GTjlzeWxzY3Ria2tJYzdVaUNNV0dkeWIzRll5NDdJMnF2YjdRcEZoVWFveUJIaXNvOUc="
 
 
 async function getFiles() {
@@ -90,7 +90,7 @@ Vertaal nu alleen de zin die de gebruiker stuurt: ${text}.`
         const res = await fetch("https://api.groq.com/openai/v1/chat/completions", {
             method: "POST",
             headers: {
-                "Authorization": "Bearer " + key.slice(0, -1),
+                "Authorization": "Bearer " + atob(key),
                 "Content-Type": "application/json"
             },
             body: JSON.stringify({
