@@ -1,60 +1,285 @@
+:root {
+    --gt-blue: #1a73e8;
+    --gt-blue-dark: #1765cc;
+    --gt-text: #202124;
+    --gt-secondary: #5f6368;
+    --gt-placeholder: #80868b;
+    --gt-border: #dadce0;
+    --gt-hover: #f8f9fa;
+    --gt-divider: #e8eaed;
+    --gt-font: "Google Sans", Roboto, Arial, sans-serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-  background-image: url('./img/bg.png');
-  color: black;
-  min-height: 100vh;
-  margin: 0;
-  display: flex;
-  justify-content: center; /* horizontal */
-  align-items: center; 
-  flex-direction: column;
-  font-family: Verdana, sans-serif;
+    min-height: 100vh;
+    font-family: var(--gt-font);
+    background: #fff;
+    color: var(--gt-text);
 }
 
-#outputtext {
-  color: white;
-}
-#prompt {
-  background: #1A1A1A;
-  color: #fff;
-  border: 0px;
-}
-
-#send {
-  margin-left: 5px;
-  padding-bottom: 5.5px;
-  background: #1A1A1A;
-  color: #fff;
-  border: 0px;
+.gt-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--gt-border);
 }
 
-#modeldropdown {
-  background: #1A1A1A;
-  color: #fff;
+.gt-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
 }
 
-#load {
-  padding: 10px;
-  border: 0px;
-  background: #1A1A1A;
-  color: #fff;
+.gt-logo {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: var(--gt-blue);
+    color: #fff;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: -1px;
 }
 
-#modelselector {
-  border: 0px;
-  padding: 10px;
-  padding-left: 0px;
+.gt-title {
+    font-size: 22px;
+    color: var(--gt-secondary);
 }
 
-#sendicon {
-  position: relative;
-  bottom: 0;
-  left: 0;
+.gt-header-links {
+    display: flex;
+    gap: 24px;
 }
 
-#output {
-  padding: 10px;
+.gt-header-links a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--gt-secondary);
+    text-decoration: none;
+    padding: 8px 12px;
+    border-radius: 8px;
 }
 
-#outputtext {
-  overflow-wrap: anywhere;
+.gt-header-links a:hover {
+    background: var(--gt-hover);
+    color: var(--gt-blue);
+}
+
+.gt-tabs {
+    display: flex;
+    gap: 8px;
+    padding: 0 24px;
+    border-bottom: 1px solid var(--gt-border);
+}
+
+.gt-tab {
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--gt-secondary);
+    border-bottom: 3px solid transparent;
+    cursor: pointer;
+    user-select: none;
+}
+
+.gt-tab:hover {
+    color: var(--gt-blue);
+    background: var(--gt-hover);
+}
+
+.gt-tab-active {
+    color: var(--gt-blue);
+    border-bottom-color: var(--gt-blue);
+}
+
+.gt-card {
+    display: flex;
+    align-items: stretch;
+    max-width: 1000px;
+    margin: 32px auto 0;
+    border: 1px solid var(--gt-border);
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(60, 64, 67, 0.15);
+    overflow: hidden;
+    min-height: 320px;
+}
+
+.gt-pane {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding-bottom: 12px;
+    min-width: 0;
+}
+
+.gt-divider {
+    width: 1px;
+    background: var(--gt-divider);
+}
+
+.gt-langbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+    padding: 0 8px 0 16px;
+    border-bottom: 1px solid var(--gt-divider);
+}
+
+.gt-langbar select {
+    appearance: none;
+    -webkit-appearance: none;
+    font-family: var(--gt-font);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--gt-blue);
+    background: transparent url("data:image/svg+xml;charset=UTF-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%235f6368' stroke-width='1.5' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") no-repeat right 0.4rem center;
+    border: none;
+    padding: 8px 24px 8px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    max-width: 100%;
+}
+
+.gt-langbar span {
+    appearance: none;
+    -webkit-appearance: none;
+    font-family: var(--gt-font);
+    font-size: 15px;
+    font-weight: 500;
+    color: var(--gt-blue);
+    border: none;
+    padding: 8px 24px 8px 8px;
+    border-radius: 8px;
+    max-width: 100%;
+}
+
+.gt-langbar select:hover,
+.gt-langbar select:focus {
+    background-color: var(--gt-hover);
+    outline: none;
+}
+
+.gt-langbar option {
+    background: #fff;
+    color: var(--gt-text);
+}
+
+.gt-swap {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--gt-blue);
+    cursor: pointer;
+}
+
+.gt-swap:hover {
+    background: var(--gt-hover);
+}
+
+textarea#source,
+.gt-target {
+    flex: 1;
+    width: 100%;
+    min-height: 180px;
+    padding: 20px 24px;
+    font-family: var(--gt-font);
+    font-size: 28px;
+    line-height: 1.35;
+    color: var(--gt-text);
+    background: transparent;
+    border: none;
+    outline: none;
+    overflow-y: auto;
+}
+
+textarea#source {
+    resize: none;
+    overflow: hidden;
+    white-space: pre-wrap;
+}
+
+textarea#source::placeholder {
+    color: var(--gt-placeholder);
+}
+
+.gt-target {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+.gt-target-empty {
+    color: var(--gt-placeholder);
+}
+
+.gt-pane-footer {
+    display: flex;
+    justify-content: flex-end;
+    gap: 4px;
+    padding: 0 12px;
+}
+
+.gt-iconbtn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: none;
+    border-radius: 50%;
+    background: transparent;
+    color: var(--gt-secondary);
+    cursor: pointer;
+}
+
+.gt-iconbtn:hover {
+    background: var(--gt-hover);
+    color: var(--gt-blue);
+}
+
+.gt-footer {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 8px 24px 24px;
+    font-size: 13px;
+    color: var(--gt-secondary);
+    text-align: right;
+}
+
+@media (max-width: 720px) {
+    .gt-card {
+        flex-direction: column;
+        margin: 16px 12px 0;
+    }
+
+    .gt-divider {
+        width: auto;
+        height: 1px;
+    }
+
+    textarea#source,
+    .gt-target {
+        font-size: 20px;
+        min-height: 120px;
+    }
+
+    .gt-header-links {
+        display: none;
+    }
 }
