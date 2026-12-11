@@ -31,7 +31,7 @@ function affixInfo(word) {
 let wordlist
 let wordlistcleared = {}
 let grammar
-const key = "Z3NrX05GTjlzeWxzY3Ria2tJYzdVaUNNV0dkeWIzRll5NDdJMnF2YjdRcEZoVWFveUJIaXNvOUc="
+const key = import.meta.env.VITE_AI_KEY;
 
 
 async function getFiles() {
